@@ -1,4 +1,4 @@
-# Welcome to the Platform MicrService Rest API wiki!
+# Welcome to the Platform Micro Service Rest API wiki!
 
 
 

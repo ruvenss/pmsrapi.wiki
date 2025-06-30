@@ -18,3 +18,11 @@ In order to deploy just copy and paste this instructions line by line in your ba
 7. `unzip -qq pmsrapi.zip && rm pmsrapi.zip`
 8. `mv pmsrapi-0.0.19/* /home/my_microservice`
 9. `./install.sh`
+
+If everything has been done correctly, you should see the following the page after installing the microservice
+
+![](https://github.com/ruvenss/pmsrapi/blob/main/documentation/pmsrapi_succesfull.jpg?raw=true)
+
+This means that the micro service is now installed as a service in your server and it will automatically start even if you reboot the server.
+
+This also means that the micro service will automatically update every time we push new code in the Main branch. if you would like to avoid this, just disable the cronjob that auto update the framework code in your crontab

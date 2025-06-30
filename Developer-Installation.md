@@ -1,3 +1,5 @@
+# ⚠️ ATTENTION DO NOT USE THIS INSTALLATION FOR CONTAINERS OR PRODUCTION, THIS IS STRICTLY FOR THE DEVELOPERS ⚠️
+
 I've create a bash script for easy installation on a Ubuntu/Debian 24 or greater Linux Distribution.
 
 This wizard will guide you step by step in the most basic Developer setup, including adding the framework as a service, and checking if the min requirements are in your Linux Distro.
